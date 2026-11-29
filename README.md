@@ -1,8 +1,10 @@
 # Containers-Buffer
-A Circular Buffer implementation providing efficient temporary storage with fixed capacity and automatic wraparound functionality. Available in both FIFO (First In, First Out) and LIFO (Last In, First Out) variants.
 
-![Pharo Version](https://img.shields.io/badge/Pharo-10+-blue)
+[![CI](https://github.com/pharo-containers/Containers-Buffer/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-Buffer/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A Circular Buffer implementation providing efficient temporary storage with fixed capacity and automatic wraparound functionality. Available in both FIFO (First In, First Out) and LIFO (Last In, First Out) variants.
 
 ## What is a Buffer?
 
@@ -18,7 +20,7 @@ The following script installs Containers-Buffer in Pharo.
 ```smalltalk
 Metacello new
   baseline: 'ContainersBuffer';
-  repository: 'github://pharo-containers/Containers-Buffer/src';
+  repository: 'github://pharo-containers/Containers-Buffer:v1.0.0/';
   load.
 ```
 
@@ -29,7 +31,7 @@ Add the following code to your Metacello baseline or configuration
 ```smalltalk
 spec 
    baseline: 'ContainersBuffer' 
-   with: [ spec repository: 'github://pharo-containers/Containers-Buffer/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-Buffer:v1.0.0/' ].
 ```
 
 ## Why use Containers-Buffer?
@@ -41,7 +43,6 @@ Buffers solve a critical problem in modern applications: **handling continuous d
 - **Zero Memory Leaks**: Automatic cleanup of old data
 - **Streaming Optimized**: Designed for continuous data flow
 - **Flexible Ordering**: Choose FIFO or LIFO based on your needs
-
 
 ## FIFO Buffer Use Cases
 
@@ -97,7 +98,6 @@ previousPage := browserHistory pop.  "Gets 'https://stackoverflow.com/questions/
 previousPage := browserHistory pop.  "Gets 'https://github.com/pharo-containers' (second most recent)"
 previousPage := browserHistory pop.  "Gets 'https://pharo.org' (third most recent)"
 ```
-
 
 ### Performance Comparison
 ```smalltalk
